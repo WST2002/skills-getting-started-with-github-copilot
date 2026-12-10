@@ -116,8 +116,11 @@ section h3 {
   line-height: 1;
 }
 
-.delete-participant:hover {
+.delete-participant:hover,
+.delete-participant:focus-visible {
   background-color: #ffebee;
+  outline: 2px solid #c62828;
+  outline-offset: 2px;
 }
 
 .delete-participant:disabled {
